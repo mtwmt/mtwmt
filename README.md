@@ -44,6 +44,11 @@
 ### ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [網站又改版啦～這次首頁變成一座可以逛的小島](https://mtwmt.com/blog/life/paper-island/)
+- [Vibe Coding 之旅：從零打造書櫃日記 App](https://mtwmt.com/blog/vibe-coding/bookshelf/)
+- [Cloudflare Workers 圖片壓縮實戰：減少 85% 的踩坑歷程](https://mtwmt.com/blog/vibe-coding/webp_compression/)
+- [Vibe Coding 實戰心得](https://mtwmt.com/blog/life/vibe-coding/)
+- [Astro 5.x 升級實戰：從 4.10 到 5.14 的完整遷移指南](https://mtwmt.com/blog/astro/astro_v5_upgrade/)
 <!-- BLOG-POST-LIST:END -->
 
 ### 📈 GitHub Stats
